@@ -1,0 +1,13 @@
+function adicionarItem(itens, item) {
+  itens.push(item)
+  return itens
+}
+
+function exportarMinusculasCSV(itens) {
+  const itensMinusculos = itens.map(function (item) {
+    return String(item).toLowerCase();
+  });
+  let csv = itensMinusculos.join(", ");
+
+  return csv;
+}
